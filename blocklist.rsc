@@ -73,7 +73,6 @@
 /ip dns static add address=127.0.0.1 name=061606084448.c.mystat-in.net
 /ip dns static add address=127.0.0.1 name=0620cd13.supcenter.berlin
 /ip dns static add address=127.0.0.1 name=064bdf.r.axf8.net
-/ip dns static add address=127.0.0.1 name=0689495890.cfd
 /ip dns static add address=127.0.0.1 name=069porn.com
 /ip dns static add address=127.0.0.1 name=070806142521.c.mystat-in.net
 /ip dns static add address=127.0.0.1 name=07634.com
@@ -81,7 +80,6 @@
 /ip dns static add address=127.0.0.1 name=090906042103.c.mystat-in.net
 /ip dns static add address=127.0.0.1 name=0909777.com
 /ip dns static add address=127.0.0.1 name=09136.top
-/ip dns static add address=127.0.0.1 name=09210.weebly.com
 /ip dns static add address=127.0.0.1 name=092706152958.c.mystat-in.net
 /ip dns static add address=127.0.0.1 name=09zyy.com
 /ip dns static add address=127.0.0.1 name=0azx1.com
@@ -268,7 +266,6 @@
 /ip dns static add address=127.0.0.1 name=1188.api.swrve.com
 /ip dns static add address=127.0.0.1 name=1188.content.swrve.com
 /ip dns static add address=127.0.0.1 name=118kbet.com
-/ip dns static add address=127.0.0.1 name=11a.pl
 /ip dns static add address=127.0.0.1 name=11bet.bz
 /ip dns static add address=127.0.0.1 name=11bet.club
 /ip dns static add address=127.0.0.1 name=11bet.com
@@ -413,7 +410,6 @@
 /ip dns static add address=127.0.0.1 name=13porno.com
 /ip dns static add address=127.0.0.1 name=13sbian.incest.click
 /ip dns static add address=127.0.0.1 name=13tabs.com
-/ip dns static add address=127.0.0.1 name=141-98-10-206.cprapid.com
 /ip dns static add address=127.0.0.1 name=14228.hittail.com
 /ip dns static add address=127.0.0.1 name=1435575.fls.doubleclick.net
 /ip dns static add address=127.0.0.1 name=143porn.com
@@ -423,7 +419,6 @@
 /ip dns static add address=127.0.0.1 name=1456.api.swrve.com
 /ip dns static add address=127.0.0.1 name=1456.content.swrve.com
 /ip dns static add address=127.0.0.1 name=145639-4902.link.iwanttodeliver.com
-/ip dns static add address=127.0.0.1 name=146a3.clatex.at
 /ip dns static add address=127.0.0.1 name=148.xg4ken.com
 /ip dns static add address=127.0.0.1 name=1493361689.rsc.cdn77.org
 /ip dns static add address=127.0.0.1 name=14b.info
@@ -435,7 +430,6 @@
 /ip dns static add address=127.0.0.1 name=150601.fc2rs.com
 /ip dns static add address=127.0.0.1 name=150teengalleries.com
 /ip dns static add address=127.0.0.1 name=15141.hittail.com
-/ip dns static add address=127.0.0.1 name=1528f231g21.top
 /ip dns static add address=127.0.0.1 name=155.fun
 /ip dns static add address=127.0.0.1 name=1559.stats.misstrends.com
 /ip dns static add address=127.0.0.1 name=15628.hittail.com
@@ -903,13 +897,12 @@
 /ip dns static add address=127.0.0.1 name=2024xemwc.com
 /ip dns static add address=127.0.0.1 name=20298.engine.mobileapptracking.com
 /ip dns static add address=127.0.0.1 name=202ch.com
-/ip dns static add address=127.0.0.1 name=203203023.sbs
+/ip dns static add address=127.0.0.1 name=204-168-249-21.cprapid.com
 /ip dns static add address=127.0.0.1 name=20585485p.rfihub.com
 /ip dns static add address=127.0.0.1 name=207-87-18-203.wsmg.digex.net
 /ip dns static add address=127.0.0.1 name=207.net
 /ip dns static add address=127.0.0.1 name=20738914p.rfihub.com
 /ip dns static add address=127.0.0.1 name=20766699p.rfihub.com
-/ip dns static add address=127.0.0.1 name=207lrf9rezerwacja.top
 /ip dns static add address=127.0.0.1 name=20909.hittail.com
 /ip dns static add address=127.0.0.1 name=20996-1061.link.iwanttodeliver.com
 /ip dns static add address=127.0.0.1 name=20asiansex.com
@@ -1131,7 +1124,6 @@
 /ip dns static add address=127.0.0.1 name=2ab7f.v.fwmrm.net
 /ip dns static add address=127.0.0.1 name=2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org
 /ip dns static add address=127.0.0.1 name=2adultflashgames.com
-/ip dns static add address=127.0.0.1 name=2b0o9a.fenomenologyphotoartgallery.eu
 /ip dns static add address=127.0.0.1 name=2baners.ero-advertising.com
 /ip dns static add address=127.0.0.1 name=2beeg.me
 /ip dns static add address=127.0.0.1 name=2beeg.mobi
@@ -1257,7 +1249,6 @@
 /ip dns static add address=127.0.0.1 name=30181.content.swrve.com
 /ip dns static add address=127.0.0.1 name=3029310foi.surf
 /ip dns static add address=127.0.0.1 name=302br.net
-/ip dns static add address=127.0.0.1 name=302lrf9rezerwacja.top
 /ip dns static add address=127.0.0.1 name=30402010.sbs
 /ip dns static add address=127.0.0.1 name=3050.b-cdn.net
 /ip dns static add address=127.0.0.1 name=30506.api.swrve.com
@@ -1329,7 +1320,6 @@
 /ip dns static add address=127.0.0.1 name=34.gs
 /ip dns static add address=127.0.0.1 name=341013.eu.cc
 /ip dns static add address=127.0.0.1 name=3415.hittail.com
-/ip dns static add address=127.0.0.1 name=342512.sbs
 /ip dns static add address=127.0.0.1 name=3426.api.swrve.com
 /ip dns static add address=127.0.0.1 name=3444.api.swrve.com
 /ip dns static add address=127.0.0.1 name=3459571470.log.optimizely.com
@@ -1339,7 +1329,6 @@
 /ip dns static add address=127.0.0.1 name=35385.hittail.com
 /ip dns static add address=127.0.0.1 name=3547711.com
 /ip dns static add address=127.0.0.1 name=3549900.com
-/ip dns static add address=127.0.0.1 name=356458364894.cfd
 /ip dns static add address=127.0.0.1 name=35786.top
 /ip dns static add address=127.0.0.1 name=3581a62b.api.splkmobile.com
 /ip dns static add address=127.0.0.1 name=35mm.incest.click
@@ -1408,7 +1397,6 @@
 /ip dns static add address=127.0.0.1 name=39128788419212.sbs
 /ip dns static add address=127.0.0.1 name=3918.hittail.com
 /ip dns static add address=127.0.0.1 name=392fbc9d.doreenfroehlich.eu
-/ip dns static add address=127.0.0.1 name=393093.eu.cc
 /ip dns static add address=127.0.0.1 name=3933.hittail.com
 /ip dns static add address=127.0.0.1 name=395688.love.echangisme-rencontre.com
 /ip dns static add address=127.0.0.1 name=3957.hittail.com
@@ -1664,14 +1652,11 @@
 /ip dns static add address=127.0.0.1 name=4.softlypacesock.com
 /ip dns static add address=127.0.0.1 name=4.tube4cum.com
 /ip dns static add address=127.0.0.1 name=400.route.to.adtracker.network
-/ip dns static add address=127.0.0.1 name=401558.us.com
 /ip dns static add address=127.0.0.1 name=401686.us.com
 /ip dns static add address=127.0.0.1 name=40220i.com
 /ip dns static add address=127.0.0.1 name=402568.us.com
-/ip dns static add address=127.0.0.1 name=402588.us.com
 /ip dns static add address=127.0.0.1 name=403.hqhost.net
 /ip dns static add address=127.0.0.1 name=403088.eu.com
-/ip dns static add address=127.0.0.1 name=403088.us.com
 /ip dns static add address=127.0.0.1 name=404.elitedollars.com
 /ip dns static add address=127.0.0.1 name=404.fuckyoucash.com
 /ip dns static add address=127.0.0.1 name=404.hqhost.net
@@ -1756,7 +1741,6 @@
 /ip dns static add address=127.0.0.1 name=47658937859.sbs
 /ip dns static add address=127.0.0.1 name=4768.api.swrve.com
 /ip dns static add address=127.0.0.1 name=4768.content.swrve.com
-/ip dns static add address=127.0.0.1 name=4769375930296.cfd
 /ip dns static add address=127.0.0.1 name=47e224be59415ec068b94bca857581bd7dde7fb6.cws.conviva.com
 /ip dns static add address=127.0.0.1 name=482365.click
 /ip dns static add address=127.0.0.1 name=483677.gu.cc
@@ -1869,6 +1853,7 @@
 /ip dns static add address=127.0.0.1 name=4love.info
 /ip dns static add address=127.0.0.1 name=4mdhukjpp.ggccxpj004.xyz
 /ip dns static add address=127.0.0.1 name=4meme.com
+/ip dns static add address=127.0.0.1 name=4mnyf.animearbwizard.bond
 /ip dns static add address=127.0.0.1 name=4nixa.net
 /ip dns static add address=127.0.0.1 name=4o64flb.com
 /ip dns static add address=127.0.0.1 name=4orn365.me
@@ -1936,7 +1921,6 @@
 /ip dns static add address=127.0.0.1 name=4xporn.com
 /ip dns static add address=127.0.0.1 name=4youcom.com
 /ip dns static add address=127.0.0.1 name=4yourhardstuff.com
-/ip dns static add address=127.0.0.1 name=4zfadx.fenomenologyphotoartgallery.eu
 /ip dns static add address=127.0.0.1 name=5-7-3-ios.userflows.ingest.crittercism.com
 /ip dns static add address=127.0.0.1 name=5-8-12-c45a17f790-android.userflows.ingest.crittercism.com
 /ip dns static add address=127.0.0.1 name=5-9-5-ios.userflows.ingest.crittercism.com
@@ -1969,7 +1953,6 @@
 /ip dns static add address=127.0.0.1 name=511a.cn
 /ip dns static add address=127.0.0.1 name=5123b.com
 /ip dns static add address=127.0.0.1 name=51251.eu.cc
-/ip dns static add address=127.0.0.1 name=51252.eu.cc
 /ip dns static add address=127.0.0.1 name=517220.eu.cc
 /ip dns static add address=127.0.0.1 name=518ad.com
 /ip dns static add address=127.0.0.1 name=5197248-trckp05t.com
@@ -1998,3 +1981,20 @@
 /ip dns static add address=127.0.0.1 name=555.porn
 /ip dns static add address=127.0.0.1 name=555win.mobi
 /ip dns static add address=127.0.0.1 name=5566688.com
+/ip dns static add address=127.0.0.1 name=5566688.net
+/ip dns static add address=127.0.0.1 name=5582200.fls.doubleclick.net
+/ip dns static add address=127.0.0.1 name=558kbet.com
+/ip dns static add address=127.0.0.1 name=55995-519009.link.iwanttodeliver.com
+/ip dns static add address=127.0.0.1 name=55xvideos.com
+/ip dns static add address=127.0.0.1 name=560pmovie.com
+/ip dns static add address=127.0.0.1 name=5616917-elr6c846t6ox-669192781-h62kf3j-41doj4sxysn4.pages.dev
+/ip dns static add address=127.0.0.1 name=56399459303.cfd
+/ip dns static add address=127.0.0.1 name=5649573002.sbs
+/ip dns static add address=127.0.0.1 name=567live.online
+/ip dns static add address=127.0.0.1 name=567live.win
+/ip dns static add address=127.0.0.1 name=567lives.top
+/ip dns static add address=127.0.0.1 name=5726.bapi.adsafeprotected.com
+/ip dns static add address=127.0.0.1 name=574893734289.cfd
+/ip dns static add address=127.0.0.1 name=57493023759.cfd
+/ip dns static add address=127.0.0.1 name=57883.net
+/ip dns static add address=127.0.0.1 name=58680dd9.ngrok.io
