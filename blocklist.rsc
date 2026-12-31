@@ -1052,7 +1052,6 @@
 /ip dns static add address=127.0.0.1 name=2578.content.swrve.com
 /ip dns static add address=127.0.0.1 name=259572.com
 /ip dns static add address=127.0.0.1 name=25vulkanvegas.com
-/ip dns static add address=127.0.0.1 name=260090.eu.cc
 /ip dns static add address=127.0.0.1 name=2607.cn
 /ip dns static add address=127.0.0.1 name=261919.eu.cc
 /ip dns static add address=127.0.0.1 name=26288.hittail.com
@@ -1925,7 +1924,6 @@
 /ip dns static add address=127.0.0.1 name=520xnxx.com
 /ip dns static add address=127.0.0.1 name=523betapp.site
 /ip dns static add address=127.0.0.1 name=5241.it
-/ip dns static add address=127.0.0.1 name=526754.eu.cc
 /ip dns static add address=127.0.0.1 name=5290727.fls.doubleclick.net
 /ip dns static add address=127.0.0.1 name=529collegesaving.com
 /ip dns static add address=127.0.0.1 name=52fikir.biz
@@ -1998,3 +1996,5 @@
 /ip dns static add address=127.0.0.1 name=5pornovideo.link
 /ip dns static add address=127.0.0.1 name=5srvpecon.ggccxpj005.xyz
 /ip dns static add address=127.0.0.1 name=5starangels.com
+/ip dns static add address=127.0.0.1 name=5starsporn.club
+/ip dns static add address=127.0.0.1 name=5starsupport.us.intellitxt.com
